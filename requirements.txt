@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+gunicorn
+sqlalchemy
+alembic
+pydantic
+pydantic-settings
+httpx
+python-dotenv
+reportlab
+aiofiles
+pytest
+pytest-asyncio
+httpx
